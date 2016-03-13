@@ -3,12 +3,12 @@
 Although not normally used this way, these example illustrate the most basic usage of the ```Timer``` class.
 ### Timer start and stop with no domain values
 ``` java
-        Timer timer = new Timer("Task1");
-        TimedTask tt = new TimedTask();
-        String result = tt.returnsRandomString();
-        timer.stop();
-        System.out.println(timer.toString());
-        System.out.println(timer.toCsv());
+Timer timer = new Timer("No_Data");  // Timer is started by default
+TimedTask tt = new TimedTask();
+String result = tt.returnsRandomString();
+timer.stop();
+System.out.println(timer.toString());
+System.out.println(timer.toCsv());
 ```
 Results: 
 ```
